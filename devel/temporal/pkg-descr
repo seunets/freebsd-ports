@@ -1,0 +1,6 @@
+Temporal is a microservice orchestration platform that enables developers
+to build scalable applications without needing to worry about underlying
+failures.
+
+It provides durable execution for stateful applications, ensuring that
+workflows execute to completion even in the face of infrastructure crashes.

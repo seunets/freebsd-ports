@@ -1,0 +1,47 @@
+#!/bin/sh
+
+# PROVIDE: temporal
+# REQUIRE: LOGIN
+# KEYWORD: shutdown
+
+. /etc/rc.subr
+
+name=temporal
+rcvar=temporal_enable
+desc="Temporal Engine"
+
+load_rc_config $name
+
+: ${temporal_enable:="NO"}
+: ${temporal_config_file:="%%PREFIX%%/etc/temporal/development-sqlite-file.yaml"}
+: ${temporal_user:="temporal"}
+: ${temporal_group:="temporal"}
+: ${temporal_logdir:="/var/log/temporal"}
+: ${temporal_dbdir:="/var/db/temporal"}
+: ${temporal_rundir:="/var/run/temporal"}
+
+logfile="${temporal_logdir}/temporal.log"
+pidfile="${temporal_rundir}/${name}.pid"
+procname="%%PREFIX%%/bin/temporal-server"
+
+command="/usr/sbin/daemon"
+command_args="-f -p ${pidfile} -o ${logfile} ${procname} --config-file ${temporal_config_file} start"
+
+start_precmd="temporal_precmd"
+
+temporal_precmd()
+{
+	if [ ! -d "${temporal_rundir}" ]; then
+		install -d -o ${temporal_user} -g ${temporal_group} -m 0755 "${temporal_rundir}"
+	fi
+
+	if [ ! -d "${temporal_logdir}" ]; then
+		install -d -o ${temporal_user} -g ${temporal_group} -m 0750 "${temporal_logdir}"
+	fi
+
+	if [ ! -d "${temporal_dbdir}" ]; then
+		install -d -o ${temporal_user} -g ${temporal_group} -m 0750 "${temporal_dbdir}"
+	fi
+}
+
+run_rc_command "$1"

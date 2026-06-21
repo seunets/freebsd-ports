@@ -1,0 +1,23 @@
+bin/temporal-server
+@sample %%ETCDIR%%/development-cass-archival.yaml.sample
+@sample %%ETCDIR%%/development-cass-es-custom.yaml.sample
+@sample %%ETCDIR%%/development-cass-es-dual.yaml.sample
+@sample %%ETCDIR%%/development-cass-es-fi.yaml.sample
+@sample %%ETCDIR%%/development-cass-es.yaml.sample
+@sample %%ETCDIR%%/development-cass-s3.yaml.sample
+@sample %%ETCDIR%%/development-cluster-a.yaml.sample
+@sample %%ETCDIR%%/development-cluster-b.yaml.sample
+@sample %%ETCDIR%%/development-cluster-c.yaml.sample
+@sample %%ETCDIR%%/development-mysql-es.yaml.sample
+@sample %%ETCDIR%%/development-mysql8.yaml.sample
+@sample %%ETCDIR%%/development-postgres-es.yaml.sample
+@sample %%ETCDIR%%/development-postgres12.yaml.sample
+@sample %%ETCDIR%%/development-sqlite-file.yaml.sample
+@sample %%ETCDIR%%/development-sqlite.yaml.sample
+@sample %%ETCDIR%%/docker.yaml.sample
+@sample %%ETCDIR%%/dynamicconfig/README.md.sample
+@sample %%ETCDIR%%/dynamicconfig/development-cass.yaml.sample
+@sample %%ETCDIR%%/dynamicconfig/development-sql.yaml.sample
+@sample %%ETCDIR%%/dynamicconfig/development-xdc.yaml.sample
+@sample %%ETCDIR%%/dynamicconfig/docker.yaml.sample
+@dir(temporal,temporal,0750) /var/db/temporal

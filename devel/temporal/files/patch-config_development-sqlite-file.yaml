@@ -1,0 +1,28 @@
+--- config/development-sqlite-file.yaml.orig	2026-06-20 00:00:00 UTC
++++ config/development-sqlite-file.yaml
+@@ -11,7 +11,7 @@ persistence:
+         user: ""
+         password: ""
+         pluginName: "sqlite"
+-        databaseName: "default"
++        databaseName: "/var/db/temporal/default"
+         connectAddr: "localhost"
+         connectProtocol: "tcp"
+         connectAttributes:
+@@ -37,7 +37,7 @@ persistence:
+         user: ""
+         password: ""
+         pluginName: "sqlite"
+-        databaseName: "default"
++        databaseName: "/var/db/temporal/default"
+         connectAddr: "localhost"
+         connectProtocol: "tcp"
+         connectAttributes:
+@@ -134,5 +134,5 @@ namespaceDefaults:
+       URI: "file:///tmp/temporal_vis_archival/development"
+ 
+ dynamicConfigClient:
+-  filepath: "config/dynamicconfig/development-sql.yaml"
++  filepath: "%%ETCDIR%%/dynamicconfig/development-sql.yaml"
+   pollInterval: "10s"
+
