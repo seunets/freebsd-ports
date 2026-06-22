@@ -1,0 +1,5 @@
+TIMESTAMP = 1782084795
+SHA256 (temporal-cli-v1.7.2-vendor.tar.gz) = 8c67592aeedc3fdf01dce4fc28dace5a2c3b94d3749c142f65a0357e979be1be
+SIZE (temporal-cli-v1.7.2-vendor.tar.gz) = 193966004
+SHA256 (temporalio-cli-v1.7.2_GH0.tar.gz) = 09045e1b257c008c543cdb998eb05431a9b2ec9b233c5f0c3c6705bfc89a128d
+SIZE (temporalio-cli-v1.7.2_GH0.tar.gz) = 321461

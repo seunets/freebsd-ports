@@ -1,0 +1,6 @@
+Temporal command-line interface and development server.
+
+The Temporal CLI provides a comprehensive toolset for interacting with Temporal
+workflows, activities, namespaces, and other Temporal components. It includes
+support for running a local development server, managing workflows, and
+interacting with Temporal clusters.
