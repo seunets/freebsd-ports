@@ -1,0 +1,5 @@
+TIMESTAMP = 1782082825
+SHA256 (go/devel_temporal-ui-server/temporal-ui-server-v2.51.0/v2.51.0.mod) = 949b5c6992125d70a21270de907e7c7c8e74c8ff1d77a72cdd03239dc202f0cb
+SIZE (go/devel_temporal-ui-server/temporal-ui-server-v2.51.0/v2.51.0.mod) = 2042
+SHA256 (go/devel_temporal-ui-server/temporal-ui-server-v2.51.0/v2.51.0.zip) = 70a0e0e7ea6fe6f2456cb687b00b24b4ffb5525af810bd8116570bed54630fd1
+SIZE (go/devel_temporal-ui-server/temporal-ui-server-v2.51.0/v2.51.0.zip) = 1817367

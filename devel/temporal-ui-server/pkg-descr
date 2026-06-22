@@ -1,0 +1,15 @@
+The Temporal UI Server is a web-based user interface for managing
+and visualizing Temporal Workflows. It provides a visual dashboard
+to inspect the state of execution, visualize workflow histories,
+and monitor task queues in real-time.
+
+Key features include:
+- Visual representation of workflow execution paths.
+- Detailed inspection of workflow event histories.
+- Management and monitoring of task queues.
+- Real-time status reporting for namespaces and worker processes.
+- Easy debugging of failed or stuck workflow executions.
+
+The UI server acts as a proxy between the browser and the Temporal
+Cluster, providing a secure and intuitive interface for operators
+and developers to interact with the platform.

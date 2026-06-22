@@ -1,0 +1,43 @@
+#!/bin/sh
+
+# PROVIDE: temporal_ui
+# REQUIRE: LOGIN DAEMON NETWORKING
+# KEYWORD: shutdown
+
+. /etc/rc.subr
+
+name="temporal_ui"
+rcvar="temporal_ui_enable"
+desc="Temporal UI"
+
+load_rc_config $name
+
+: ${temporal_ui_enable:="NO"}
+: ${temporal_ui_root_dir:="%%PREFIX%%/etc/temporal-ui-server"}
+: ${temporal_ui_config_dir_path:="/"}
+: ${temporal_ui_user:="temporal"}
+: ${temporal_ui_group:="temporal"}
+: ${temporal_ui_logdir:="/var/log/temporal"}
+: ${temporal_ui_env:="TEMPORAL_GRPC_TARGET=127.0.0.1:7233 TEMPORAL_UI_PORT=8080 TEMPORAL_ROOT=${temporal_ui_root_dir} TEMPORAL_CONFIG_DIR=${temporal_ui_config_dir_path}"}
+
+logfile="${temporal_ui_logdir}/${name}.log"
+pidfile="/var/run/temporal/${name}.pid"
+procname="%%PREFIX%%/bin/temporal-ui-server"
+
+command="/usr/sbin/daemon"
+command_args="-f -p ${pidfile} -o ${logfile} ${procname} start"
+
+start_precmd="temporal_ui_prestart"
+
+temporal_ui_prestart()
+{
+    if [ ! -e "${pidfile}" ]; then
+        install -o ${temporal_ui_user} -g ${temporal_ui_group} -m 644 /dev/null ${pidfile}
+    fi
+
+    if [ ! -d "${temporal_logdir}" ]; then
+        install -d -o ${temporal_ui_user} -g ${temporal_ui_group} -m 0750 "${temporal_ui_logdir}"
+    fi
+}
+
+run_rc_command "$1"

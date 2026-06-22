@@ -1,0 +1,6 @@
+bin/temporal-ui-server
+%%ETCDIR%%/base.yaml.sample
+%%ETCDIR%%/development.yaml.sample
+%%ETCDIR%%/docker.yaml.sample
+%%ETCDIR%%/e2e.yaml.sample
+%%ETCDIR%%/with-auth.yaml.sample
